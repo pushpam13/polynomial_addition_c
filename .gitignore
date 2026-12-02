@@ -1,0 +1,9 @@
+# C compiler output
+*.exe
+*.out
+*.o
+*.obj
+
+# Editor folders
+.vscode/
+.idea/
